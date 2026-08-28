@@ -1,0 +1,60 @@
+import { blob, circle, ellipse, poly, rect, star } from '../../lib/shapes'
+import type { Illustration } from '../../types'
+
+const owl: Illustration = {
+  id: 'night-owl',
+  title: 'Night Owl',
+  viewBox: [0, 0, 1000, 1000],
+  lineWidth: 5,
+  paper: '#fffdf8',
+  regions: [
+    { id: 'sky', d: rect(0, 0, 1000, 1000), hint: '#2b4a7d' },
+    { id: 'moon', d: circle(790, 210, 130), hint: '#ffe9a8' },
+    { id: 'star-a', d: star(160, 180, 30), hint: '#ffd166' },
+    { id: 'star-b', d: star(310, 300, 20), hint: '#ffd166' },
+    { id: 'star-c', d: star(120, 460, 18), hint: '#ffd166' },
+    { id: 'star-d', d: star(880, 560, 22), hint: '#ffd166' },
+    { id: 'star-e', d: star(660, 120, 16), hint: '#ffd166' },
+    { id: 'hills', d: 'M 0 1000 L 0 880 Q 220 800 430 862 Q 660 928 1000 848 L 1000 1000 Z', hint: '#33702f' },
+    { id: 'branch', d: 'M 0 754 C 180 730 320 740 420 762 L 1000 742 L 1000 800 L 430 812 C 320 796 170 790 0 812 Z', hint: '#5a3a28' },
+    { id: 'leaf-a', d: 'M 180 742 C 120 700 118 636 168 616 C 208 650 214 706 180 742 Z', hint: '#5b9d54' },
+    { id: 'leaf-b', d: 'M 850 742 C 910 700 912 636 862 616 C 822 650 816 706 850 742 Z', hint: '#33702f' },
+    { id: 'leaf-c', d: 'M 262 812 C 210 856 214 916 264 936 C 300 902 296 848 262 812 Z', hint: '#5b9d54' },
+    { id: 'tuft-l', d: poly([[386, 336], [352, 232], [452, 292]]), hint: '#8c5a3c' },
+    { id: 'tuft-r', d: poly([[614, 336], [648, 232], [548, 292]]), hint: '#8c5a3c' },
+    {
+      id: 'body',
+      d: blob([
+        [500, 250],
+        [640, 320],
+        [690, 480],
+        [660, 660],
+        [500, 754],
+        [340, 660],
+        [310, 480],
+        [360, 320],
+      ]),
+      hint: '#8c5a3c',
+    },
+    { id: 'wing-l', d: 'M 356 388 C 300 470 300 600 350 700 C 396 664 410 520 396 400 Z', hint: '#5a3a28' },
+    { id: 'wing-r', d: 'M 644 388 C 700 470 700 600 650 700 C 604 664 590 520 604 400 Z', hint: '#5a3a28' },
+    { id: 'belly', d: 'M 500 470 C 574 470 606 580 592 668 C 562 726 438 726 408 668 C 394 580 426 470 500 470 Z', hint: '#f2e2c4' },
+    { id: 'face-l', d: circle(444, 386, 84), hint: '#f2e2c4' },
+    { id: 'face-r', d: circle(556, 386, 84), hint: '#f2e2c4' },
+    { id: 'eye-l', d: circle(444, 386, 46), hint: '#ffffff' },
+    { id: 'eye-r', d: circle(556, 386, 46), hint: '#ffffff' },
+    { id: 'pupil-l', d: circle(444, 386, 22), hint: '#33302c' },
+    { id: 'pupil-r', d: circle(556, 386, 22), hint: '#33302c' },
+    { id: 'beak', d: poly([[500, 430], [472, 466], [528, 466]]), hint: '#ffc94d' },
+    { id: 'foot-l', d: ellipse(452, 766, 46, 22), hint: '#ffc94d' },
+    { id: 'foot-r', d: ellipse(548, 766, 46, 22), hint: '#ffc94d' },
+  ],
+  details: [
+    { d: circle(452, 376, 8) + ' ' + circle(564, 376, 8), width: 0.4 },
+    { d: 'M 440 540 q 30 26 60 0 q 30 26 60 0 M 424 610 q 30 26 60 0 q 30 26 60 0 M 440 680 q 30 26 60 0 q 30 26 60 0', width: 0.5 },
+    { d: 'M 432 758 v 20 M 452 756 v 22 M 472 758 v 20 M 528 758 v 20 M 548 756 v 22 M 568 758 v 20', width: 0.5 },
+    { d: 'M 760 170 q 20 -18 40 0 M 800 250 q 18 -16 36 0', width: 0.5 },
+  ],
+}
+
+export default owl
